@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	dns
+#open	2026-12-01-16-44-05
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	trans_id	rtt	query	qclass	qclass_name	qtype	qtype_name	rcode	rcode_name	AA	TC	RD	RA	Z	answers	TTLs	rejected	opcode	opcode_name
+#types	time	string	addr	port	addr	port	enum	count	interval	string	count	string	count	string	count	string	bool	bool	bool	bool	count	vector[string]	vector[interval]	bool	count	string
+1697009878.580105	CVfjWv4DUr0OxqJiB2	10.0.0.131	62447	224.0.0.252	5355	udp	24859	-	marketing-pc	1	C_INTERNET	255	*	-	-	F	F	F	F	0	-	-	F	0	query
+#close	2026-12-01-16-44-06

@@ -1,0 +1,19 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ntlm
+#open	2026-12-01-16-44-05
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	username	hostname	domainname	server_nb_computer_name	server_dns_computer_name	server_tree_name	success
+#types	time	string	addr	port	addr	port	string	string	string	string	string	string	bool
+1697010128.877994	CY0tL4235GivA5dko5	10.0.0.130	49696	10.0.0.133	445	ssales	HR-PC	-	SALES-PC	Sales-PC	-	T
+1697010128.973655	Cy9dGo1LLaj7SEOBr7	10.0.0.130	49698	10.0.0.133	49669	IEUser	HR-PC	.	SALES-PC	Sales-PC	-	-
+1697010356.311142	CZdPHhbBmG1KrXYYg	10.0.0.130	49700	10.0.0.133	49669	IEUser	HR-PC	.	SALES-PC	Sales-PC	-	-
+1697010381.974635	CntQiz2XJsyNkmpPlh	10.0.0.130	49703	10.0.0.131	445	IEUser	HR-PC	.	MARKETING-PC	Marketing-PC	-	T
+1697010379.910698	Cq60jqfJQR9nz1VTf	10.0.0.130	49701	10.0.0.131	445	jdoe	HR-PC	-	MARKETING-PC	Marketing-PC	-	-
+1697010382.077227	CzHspC4Hda5rUocUC4	10.0.0.130	49705	10.0.0.131	49669	IEUser	HR-PC	.	MARKETING-PC	Marketing-PC	-	-
+1697010393.560945	CG5SSbRp09OwenOK8	10.0.0.130	49707	10.0.0.131	445	IEUser	HR-PC	.	MARKETING-PC	Marketing-PC	-	T
+1697010393.627367	Cf8Pu93QbjA7tcYBFg	10.0.0.130	49709	10.0.0.131	49669	IEUser	HR-PC	.	MARKETING-PC	Marketing-PC	-	-
+1697010400.032925	CpF4Eu3MMSV9tjLOx1	10.0.0.130	49711	10.0.0.131	445	IEUser	HR-PC	.	MARKETING-PC	Marketing-PC	-	T
+1697010400.096022	C5qn4goM2FF3JHinb	10.0.0.130	49713	10.0.0.131	49669	IEUser	HR-PC	.	MARKETING-PC	Marketing-PC	-	-
+#close	2026-12-01-16-44-06

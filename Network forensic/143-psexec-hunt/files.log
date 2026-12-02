@@ -1,0 +1,17 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	files
+#open	2026-12-01-16-44-05
+#fields	ts	fuid	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	source	depth	analyzers	mime_type	filename	duration	local_orig	is_orig	seen_bytes	total_bytes	missing_bytes	overflow_bytes	timedout	parent_fuid	md5	sha1	sha256	extracted	extracted_cutoff	extracted_size
+#types	time	string	string	addr	port	addr	port	string	count	set[string]	string	string	interval	bool	bool	count	count	count	count	bool	string	string	string	string	string	bool	count
+1697010128.886768	F4tbmakEubZXhYR79	CY0tL4235GivA5dko5	10.0.0.130	49696	10.0.0.133	445	SMB	0	PE	application/x-dosexec	PSEXESVC.exe	0.001708	T	T	196608	-	0	0	F	-	-	-	-	-	-	-
+1697010129.180876	FCI3VE3NCtgh7fY2x5	CY0tL4235GivA5dko5	10.0.0.130	49696	10.0.0.133	445	SMB	0	(empty)	-	PSEXEC-HR-PC-1C6C5D14.key	0.000644	T	T	16	-	0	0	F	-	-	-	-	-	-	-
+1697010381.982225	FostYa1EqRKQUeY2g	CntQiz2XJsyNkmpPlh	10.0.0.130	49703	10.0.0.131	445	SMB	0	PE	application/x-dosexec	PSEXESVC.exe	0.002798	T	T	242064	-	0	0	F	-	-	-	-	-	-	-
+1697010382.276157	F46Bd113PxllTaI9Ui	CntQiz2XJsyNkmpPlh	10.0.0.130	49703	10.0.0.131	445	SMB	0	(empty)	-	PSEXEC-HR-PC-8FF87B23.key	0.000509	T	T	16	-	0	0	F	-	-	-	-	-	-	-
+1697010393.566302	Fffc431geX4FzaOnkb	CG5SSbRp09OwenOK8	10.0.0.130	49707	10.0.0.131	445	SMB	0	PE	application/x-dosexec	PSEXESVC.exe	0.002004	T	T	242064	-	0	0	F	-	-	-	-	-	-	-
+1697010393.818791	FAf54x233p6LX5GIll	CG5SSbRp09OwenOK8	10.0.0.130	49707	10.0.0.131	445	SMB	0	(empty)	-	PSEXEC-HR-PC-AF58F077.key	0.000463	T	T	16	-	0	0	F	-	-	-	-	-	-	-
+1697010400.037690	FAnDfM22C51MsfmAP6	CpF4Eu3MMSV9tjLOx1	10.0.0.130	49711	10.0.0.131	445	SMB	0	PE	application/x-dosexec	PSEXESVC.exe	0.002062	T	T	242064	-	0	0	F	-	-	-	-	-	-	-
+1697010400.271823	FqrTkW2S7EllGAnHuc	CpF4Eu3MMSV9tjLOx1	10.0.0.130	49711	10.0.0.131	445	SMB	0	(empty)	-	PSEXEC-HR-PC-CF174DD5.key	0.000433	T	T	16	-	0	0	F	-	-	-	-	-	-	-
+#close	2026-12-01-16-44-06

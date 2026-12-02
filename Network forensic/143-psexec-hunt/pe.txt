@@ -1,0 +1,712 @@
+DOS Header
+    Magic number:                    0x5a4d (MZ)
+    Bytes in last page:              144
+    Pages in file:                   3
+    Relocations:                     0
+    Size of header in paragraphs:    4
+    Minimum extra paragraphs:        0
+    Maximum extra paragraphs:        65535
+    Initial (relative) SS value:     0
+    Initial SP value:                0xb8
+    Initial IP value:                0
+    Initial (relative) CS value:     0
+    Address of relocation table:     0x40
+    Overlay number:                  0
+    OEM identifier:                  0
+    OEM information:                 0
+    PE header offset:                0x118
+COFF/File header
+    Machine:                         0x8664 IMAGE_FILE_MACHINE_AMD64
+    Number of sections:              7
+    Date/time stamp:                 1680812898 (Thu, 06 Apr 2023 20:28:18 UTC)
+    Symbol Table offset:             0
+    Number of symbols:               0
+    Size of optional header:         0xf0
+    Characteristics:                 0x22
+    Characteristics names
+                                         IMAGE_FILE_EXECUTABLE_IMAGE
+                                         IMAGE_FILE_LARGE_ADDRESS_AWARE
+Optional/Image header
+    Magic number:                    0x20b (PE32+)
+    Linker major version:            14
+    Linker minor version:            34
+    Size of .text section:           0x21400
+    Size of .data section:           0x38600
+    Size of .bss section:            0
+    Entrypoint:                      0x76bc
+    Address of .text section:        0x1000
+    ImageBase:                       0x140000000
+    Alignment of sections:           0x1000
+    Alignment factor:                0x200
+    Major version of required OS:    6
+    Minor version of required OS:    0
+    Major version of image:          0
+    Minor version of image:          0
+    Major version of subsystem:      6
+    Minor version of subsystem:      0
+    Size of image:                   0x5f000
+    Size of headers:                 0x400
+    Checksum:                        0x45bd8
+    Subsystem required:              0x3 (IMAGE_SUBSYSTEM_WINDOWS_CUI)
+    DLL characteristics:             0x8160
+    DLL characteristics names
+                                         UNKNOWN[0x20]
+                                         IMAGE_DLLCHARACTERISTICS_DYNAMIC_BASE
+                                         IMAGE_DLLCHARACTERISTICS_NX_COMPAT
+                                         IMAGE_DLLCHARACTERISTICS_TERMINAL_SERVER_AWARE
+    Size of stack to reserve:        0x100000
+    Size of stack to commit:         0x1000
+    Size of heap space to reserve:   0x100000
+    Size of heap space to commit:    0x1000
+Data directories
+    Directory
+        IMAGE_DIRECTORY_ENTRY_IMPORT:    0x35284 (120 bytes)
+    Directory
+        IMAGE_DIRECTORY_ENTRY_RESOURCE:  0x5d000 (1528 bytes)
+    Directory
+        IMAGE_DIRECTORY_ENTRY_EXCEPTION: 0x5a000 (7044 bytes)
+    Directory
+        IMAGE_DIRECTORY_ENTRY_SECURITY:  0x38a00 (10128 bytes)
+    Directory
+        IMAGE_DIRECTORY_ENTRY_BASERELOC: 0x5e000 (1828 bytes)
+    Directory
+        IMAGE_DIRECTORY_ENTRY_DEBUG:     0x32b30 (84 bytes)
+    Directory
+        IMAGE_DIRECTORY_ENTRY_LOAD_CONFIG: 0x329f0 (320 bytes)
+    Directory
+        IMAGE_DIRECTORY_ENTRY_IAT:       0x23000 (1472 bytes)
+Imported functions
+    Library
+        Name:                            USERENV.dll
+        Functions
+            Function
+                Hint:                            10
+                Name:                            DestroyEnvironmentBlock
+            Function
+                Hint:                            43
+                Name:                            LoadUserProfileW
+            Function
+                Hint:                            3
+                Name:                            CreateEnvironmentBlock
+            Function
+                Hint:                            55
+                Name:                            UnloadUserProfile
+    Library
+        Name:                            KERNEL32.dll
+        Functions
+            Function
+                Hint:                            534
+                Name:                            GetConsoleMode
+            Function
+                Hint:                            1591
+                Name:                            WideCharToMultiByte
+            Function
+                Hint:                            1307
+                Name:                            SetConsoleCtrlHandler
+            Function
+                Hint:                            1550
+                Name:                            WaitForMultipleObjects
+            Function
+                Hint:                            170
+                Name:                            CompareStringW
+            Function
+                Hint:                            437
+                Name:                            FlsFree
+            Function
+                Hint:                            439
+                Name:                            FlsSetValue
+            Function
+                Hint:                            438
+                Name:                            FlsGetValue
+            Function
+                Hint:                            436
+                Name:                            FlsAlloc
+            Function
+                Hint:                            496
+                Name:                            GetCommandLineA
+            Function
+                Hint:                            449
+                Name:                            FormatMessageW
+            Function
+                Hint:                            1657
+                Name:                            lstrlenW
+            Function
+                Hint:                            1391
+                Name:                            SetProcessAffinityMask
+            Function
+                Hint:                            832
+                Name:                            GetVersion
+            Function
+                Hint:                            1267
+                Name:                            ResumeThread
+            Function
+                Hint:                            600
+                Name:                            GetExitCodeProcess
+            Function
+                Hint:                            1427
+                Name:                            SetThreadPriority
+            Function
+                Hint:                            1476
+                Name:                            TerminateProcess
+            Function
+                Hint:                            206
+                Name:                            CreateEventW
+            Function
+                Hint:                            724
+                Name:                            GetProcessHeap
+            Function
+                Hint:                            880
+                Name:                            HeapFree
+            Function
+                Hint:                            876
+                Name:                            HeapAlloc
+            Function
+                Hint:                            236
+                Name:                            CreateNamedPipeW
+            Function
+                Hint:                            312
+                Name:                            DisconnectNamedPipe
+            Function
+                Hint:                            238
+                Name:                            CreatePipe
+            Function
+                Hint:                            1351
+                Name:                            SetErrorMode
+            Function
+                Hint:                            1375
+                Name:                            SetHandleInformation
+            Function
+                Hint:                            629
+                Name:                            GetFullPathNameW
+            Function
+                Hint:                            441
+                Name:                            FlushFileBuffers
+            Function
+                Hint:                            380
+                Name:                            ExpandEnvironmentStringsW
+            Function
+                Hint:                            566
+                Name:                            GetCurrentThread
+            Function
+                Hint:                            1176
+                Name:                            ReadFile
+            Function
+                Hint:                            1042
+                Name:                            MultiByteToWideChar
+            Function
+                Hint:                            453
+                Name:                            FreeLibrary
+            Function
+                Hint:                            562
+                Name:                            GetCurrentProcess
+            Function
+                Hint:                            1460
+                Name:                            Sleep
+            Function
+                Hint:                            1552
+                Name:                            WaitForSingleObject
+            Function
+                Hint:                            1352
+                Name:                            SetEvent
+            Function
+                Hint:                            171
+                Name:                            ConnectNamedPipe
+            Function
+                Hint:                            637
+                Name:                            GetLastError
+            Function
+                Hint:                            148
+                Name:                            CloseHandle
+            Function
+                Hint:                            1611
+                Name:                            WriteFile
+            Function
+                Hint:                            296
+                Name:                            DeleteFileW
+            Function
+                Hint:                            218
+                Name:                            CreateFileW
+            Function
+                Hint:                            1421
+                Name:                            SetThreadGroupAffinity
+            Function
+                Hint:                            1390
+                Name:                            SetPriorityClass
+            Function
+                Hint:                            657
+                Name:                            GetModuleFileNameW
+            Function
+                Hint:                            1010
+                Name:                            LocalFree
+            Function
+                Hint:                            717
+                Name:                            GetProcAddress
+            Function
+                Hint:                            661
+                Name:                            GetModuleHandleW
+            Function
+                Hint:                            618
+                Name:                            GetFileType
+            Function
+                Hint:                            497
+                Name:                            GetCommandLineW
+            Function
+                Hint:                            755
+                Name:                            GetStdHandle
+            Function
+                Hint:                            998
+                Name:                            LoadLibraryExW
+            Function
+                Hint:                            834
+                Name:                            GetVersionExW
+            Function
+                Hint:                            1380
+                Name:                            SetLastError
+            Function
+                Hint:                            538
+                Name:                            GetConsoleOutputCP
+            Function
+                Hint:                            616
+                Name:                            GetFileSizeEx
+            Function
+                Hint:                            1365
+                Name:                            SetFilePointerEx
+            Function
+                Hint:                            883
+                Name:                            HeapReAlloc
+            Function
+                Hint:                            399
+                Name:                            FindClose
+            Function
+                Hint:                            405
+                Name:                            FindFirstFileExW
+            Function
+                Hint:                            422
+                Name:                            FindNextFileW
+            Function
+                Hint:                            942
+                Name:                            IsValidCodePage
+            Function
+                Hint:                            460
+                Name:                            GetACP
+            Function
+                Hint:                            694
+                Name:                            GetOEMCP
+            Function
+                Hint:                            475
+                Name:                            GetCPInfo
+            Function
+                Hint:                            595
+                Name:                            GetEnvironmentStringsW
+            Function
+                Hint:                            452
+                Name:                            FreeEnvironmentStringsW
+            Function
+                Hint:                            1350
+                Name:                            SetEnvironmentVariableW
+            Function
+                Hint:                            760
+                Name:                            GetStringTypeW
+            Function
+                Hint:                            885
+                Name:                            HeapSize
+            Function
+                Hint:                            1610
+                Name:                            WriteConsoleW
+            Function
+                Hint:                            980
+                Name:                            LCMapStringW
+            Function
+                Hint:                            454
+                Name:                            FreeLibraryAndExitThread
+            Function
+                Hint:                            377
+                Name:                            ExitThread
+            Function
+                Hint:                            1269
+                Name:                            RtlCaptureContext
+            Function
+                Hint:                            1277
+                Name:                            RtlLookupFunctionEntry
+            Function
+                Hint:                            1284
+                Name:                            RtlVirtualUnwind
+            Function
+                Hint:                            1510
+                Name:                            UnhandledExceptionFilter
+            Function
+                Hint:                            1444
+                Name:                            SetUnhandledExceptionFilter
+            Function
+                Hint:                            936
+                Name:                            IsProcessorFeaturePresent
+            Function
+                Hint:                            1136
+                Name:                            QueryPerformanceCounter
+            Function
+                Hint:                            563
+                Name:                            GetCurrentProcessId
+            Function
+                Hint:                            567
+                Name:                            GetCurrentThreadId
+            Function
+                Hint:                            778
+                Name:                            GetSystemTimeAsFileTime
+            Function
+                Hint:                            906
+                Name:                            InitializeSListHead
+            Function
+                Hint:                            928
+                Name:                            IsDebuggerPresent
+            Function
+                Hint:                            753
+                Name:                            GetStartupInfoW
+            Function
+                Hint:                            1279
+                Name:                            RtlPcToFileHeader
+            Function
+                Hint:                            1159
+                Name:                            RaiseException
+            Function
+                Hint:                            1283
+                Name:                            RtlUnwindEx
+            Function
+                Hint:                            325
+                Name:                            EncodePointer
+            Function
+                Hint:                            329
+                Name:                            EnterCriticalSection
+            Function
+                Hint:                            992
+                Name:                            LeaveCriticalSection
+            Function
+                Hint:                            291
+                Name:                            DeleteCriticalSection
+            Function
+                Hint:                            902
+                Name:                            InitializeCriticalSectionAndSpinCount
+            Function
+                Hint:                            1494
+                Name:                            TlsAlloc
+            Function
+                Hint:                            1496
+                Name:                            TlsGetValue
+            Function
+                Hint:                            1497
+                Name:                            TlsSetValue
+            Function
+                Hint:                            1495
+                Name:                            TlsFree
+            Function
+                Hint:                            1282
+                Name:                            RtlUnwind
+            Function
+                Hint:                            376
+                Name:                            ExitProcess
+            Function
+                Hint:                            660
+                Name:                            GetModuleHandleExW
+            Function
+                Hint:                            1407
+                Name:                            SetStdHandle
+            Function
+                Hint:                            259
+                Name:                            CreateThread
+    Library
+        Name:                            USER32.dll
+        Functions
+            Function
+                Hint:                            80
+                Name:                            CloseDesktop
+            Function
+                Hint:                            670
+                Name:                            OpenDesktopW
+            Function
+                Hint:                            675
+                Name:                            OpenWindowStationW
+            Function
+                Hint:                            84
+                Name:                            CloseWindowStation
+            Function
+                Hint:                            860
+                Name:                            SetProcessWindowStation
+            Function
+                Hint:                            432
+                Name:                            GetProcessWindowStation
+            Function
+                Hint:                            885
+                Name:                            SetUserObjectSecurity
+            Function
+                Hint:                            475
+                Name:                            GetUserObjectSecurity
+    Library
+        Name:                            ADVAPI32.dll
+        Functions
+            Function
+                Hint:                            334
+                Name:                            GetSecurityInfo
+            Function
+                Hint:                            752
+                Name:                            StartServiceCtrlDispatcherW
+            Function
+                Hint:                            744
+                Name:                            SetServiceStatus
+            Function
+                Hint:                            681
+                Name:                            RegisterServiceCtrlHandlerW
+            Function
+                Hint:                            694
+                Name:                            ReportEventW
+            Function
+                Hint:                            676
+                Name:                            RegisterEventSourceW
+            Function
+                Hint:                            237
+                Name:                            DeregisterEventSource
+            Function
+                Hint:                            402
+                Name:                            LookupAccountNameW
+            Function
+                Hint:                            404
+                Name:                            LookupAccountSidW
+            Function
+                Hint:                            328
+                Name:                            GetSecurityDescriptorDacl
+            Function
+                Hint:                            291
+                Name:                            GetAclInformation
+            Function
+                Hint:                            261
+                Name:                            EqualSid
+            Function
+                Hint:                            241
+                Name:                            DuplicateTokenEx
+            Function
+                Hint:                            133
+                Name:                            CopySid
+            Function
+                Hint:                            139
+                Name:                            CreateProcessAsUserW
+            Function
+                Hint:                            528
+                Name:                            OpenThreadToken
+            Function
+                Hint:                            375
+                Name:                            ImpersonateNamedPipeClient
+            Function
+                Hint:                            217
+                Name:                            CryptHashData
+            Function
+                Hint:                            196
+                Name:                            CryptCreateHash
+            Function
+                Hint:                            197
+                Name:                            CryptDecrypt
+            Function
+                Hint:                            203
+                Name:                            CryptEncrypt
+            Function
+                Hint:                            219
+                Name:                            CryptImportKey
+            Function
+                Hint:                            208
+                Name:                            CryptExportKey
+            Function
+                Hint:                            200
+                Name:                            CryptDestroyKey
+            Function
+                Hint:                            198
+                Name:                            CryptDeriveKey
+            Function
+                Hint:                            209
+                Name:                            CryptGenKey
+            Function
+                Hint:                            220
+                Name:                            CryptReleaseContext
+            Function
+                Hint:                            194
+                Name:                            CryptAcquireContextW
+            Function
+                Hint:                            582
+                Name:                            QueryServiceStatus
+            Function
+                Hint:                            527
+                Name:                            OpenServiceW
+            Function
+                Hint:                            525
+                Name:                            OpenSCManagerW
+            Function
+                Hint:                            236
+                Name:                            DeleteService
+            Function
+                Hint:                            145
+                Name:                            CreateServiceW
+            Function
+                Hint:                            106
+                Name:                            ControlService
+            Function
+                Hint:                            101
+                Name:                            CloseServiceHandle
+            Function
+                Hint:                            400
+                Name:                            LogonUserW
+            Function
+                Hint:                            695
+                Name:                            RevertToSelf
+            Function
+                Hint:                            31
+                Name:                            AdjustTokenPrivileges
+            Function
+                Hint:                            523
+                Name:                            OpenProcessToken
+            Function
+                Hint:                            426
+                Name:                            LsaEnumerateAccountRights
+            Function
+                Hint:                            457
+                Name:                            LsaOpenPolicy
+            Function
+                Hint:                            416
+                Name:                            LsaClose
+            Function
+                Hint:                            433
+                Name:                            LsaFreeMemory
+            Function
+                Hint:                            739
+                Name:                            SetSecurityInfo
+            Function
+                Hint:                            718
+                Name:                            SetEntriesInAclW
+            Function
+                Hint:                            410
+                Name:                            LookupPrivilegeValueW
+            Function
+                Hint:                            746
+                Name:                            SetTokenInformation
+            Function
+                Hint:                            734
+                Name:                            SetSecurityDescriptorDacl
+            Function
+                Hint:                            378
+                Name:                            InitializeSecurityDescriptor
+            Function
+                Hint:                            377
+                Name:                            InitializeAcl
+            Function
+                Hint:                            347
+                Name:                            GetTokenInformation
+            Function
+                Hint:                            310
+                Name:                            GetLengthSid
+            Function
+                Hint:                            290
+                Name:                            GetAce
+            Function
+                Hint:                            287
+                Name:                            FreeSid
+            Function
+                Hint:                            32
+                Name:                            AllocateAndInitializeSid
+            Function
+                Hint:                            22
+                Name:                            AddAce
+            Function
+                Hint:                            16
+                Name:                            AddAccessAllowedAce
+            Function
+                Hint:                            655
+                Name:                            RegQueryValueExW
+            Function
+                Hint:                            645
+                Name:                            RegOpenKeyW
+            Function
+                Hint:                            593
+                Name:                            RegCloseKey
+    Library
+        Name:                            SHELL32.dll
+        Functions
+            Function
+                Hint:                            9
+                Name:                            CommandLineToArgvW
+Exported functions
+Sections
+    Section
+        Name:                            .text
+        Virtual Size:                    0x21230 (135728 bytes)
+        Virtual Address:                 0x1000
+        Size Of Raw Data:                0x21400 (136192 bytes)
+        Pointer To Raw Data:             0x400
+        Number Of Relocations:           0
+        Characteristics:                 0x60000020
+        Characteristic Names
+                                             IMAGE_SCN_CNT_CODE
+                                             IMAGE_SCN_MEM_EXECUTE
+                                             IMAGE_SCN_MEM_READ
+    Section
+        Name:                            .rdata
+        Virtual Size:                    0x13652 (79442 bytes)
+        Virtual Address:                 0x23000
+        Size Of Raw Data:                0x13800 (79872 bytes)
+        Pointer To Raw Data:             0x21800
+        Number Of Relocations:           0
+        Characteristics:                 0x40000040
+        Characteristic Names
+                                             IMAGE_SCN_CNT_INITIALIZED_DATA
+                                             IMAGE_SCN_MEM_READ
+    Section
+        Name:                            .data
+        Virtual Size:                    0x221e0 (139744 bytes)
+        Virtual Address:                 0x37000
+        Size Of Raw Data:                0xe00 (3584 bytes)
+        Pointer To Raw Data:             0x35000
+        Number Of Relocations:           0
+        Characteristics:                 0xc0000040
+        Characteristic Names
+                                             IMAGE_SCN_CNT_INITIALIZED_DATA
+                                             IMAGE_SCN_MEM_READ
+                                             IMAGE_SCN_MEM_WRITE
+    Section
+        Name:                            .pdata
+        Virtual Size:                    0x1b84 (7044 bytes)
+        Virtual Address:                 0x5a000
+        Size Of Raw Data:                0x1c00 (7168 bytes)
+        Pointer To Raw Data:             0x35e00
+        Number Of Relocations:           0
+        Characteristics:                 0x40000040
+        Characteristic Names
+                                             IMAGE_SCN_CNT_INITIALIZED_DATA
+                                             IMAGE_SCN_MEM_READ
+    Section
+        Name:                            _RDATA
+        Virtual Size:                    0x15c (348 bytes)
+        Virtual Address:                 0x5c000
+        Size Of Raw Data:                0x200 (512 bytes)
+        Pointer To Raw Data:             0x37a00
+        Number Of Relocations:           0
+        Characteristics:                 0x40000040
+        Characteristic Names
+                                             IMAGE_SCN_CNT_INITIALIZED_DATA
+                                             IMAGE_SCN_MEM_READ
+    Section
+        Name:                            .rsrc
+        Virtual Size:                    0x5f8 (1528 bytes)
+        Virtual Address:                 0x5d000
+        Size Of Raw Data:                0x600 (1536 bytes)
+        Pointer To Raw Data:             0x37c00
+        Number Of Relocations:           0
+        Characteristics:                 0x40000040
+        Characteristic Names
+                                             IMAGE_SCN_CNT_INITIALIZED_DATA
+                                             IMAGE_SCN_MEM_READ
+    Section
+        Name:                            .reloc
+        Virtual Size:                    0x724 (1828 bytes)
+        Virtual Address:                 0x5e000
+        Size Of Raw Data:                0x800 (2048 bytes)
+        Pointer To Raw Data:             0x38200
+        Number Of Relocations:           0
+        Characteristics:                 0x42000040
+        Characteristic Names
+                                             IMAGE_SCN_CNT_INITIALIZED_DATA
+                                             IMAGE_SCN_MEM_DISCARDABLE
+                                             IMAGE_SCN_MEM_READ

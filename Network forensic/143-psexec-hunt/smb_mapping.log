@@ -1,0 +1,18 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	smb_mapping
+#open	2026-12-01-16-44-05
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	path	service	native_file_system	share_type
+#types	time	string	addr	port	addr	port	string	string	string	string
+1697010128.881275	CY0tL4235GivA5dko5	10.0.0.130	49696	10.0.0.133	445	\\\\10.0.0.133\\IPC$	-	-	PIPE
+1697010128.882995	CY0tL4235GivA5dko5	10.0.0.130	49696	10.0.0.133	445	\\\\10.0.0.133\\ADMIN$	-	-	DISK
+1697010356.318784	CY0tL4235GivA5dko5	10.0.0.130	49696	10.0.0.133	445	\\\\10.0.0.133\\ADMIN$	-	-	DISK
+1697010381.977546	CntQiz2XJsyNkmpPlh	10.0.0.130	49703	10.0.0.131	445	\\\\10.0.0.131\\ADMIN$	-	-	DISK
+1697010382.299037	CntQiz2XJsyNkmpPlh	10.0.0.130	49703	10.0.0.131	445	\\\\10.0.0.131\\IPC$	-	-	PIPE
+1697010393.563112	CG5SSbRp09OwenOK8	10.0.0.130	49707	10.0.0.131	445	\\\\10.0.0.131\\ADMIN$	-	-	DISK
+1697010393.840575	CG5SSbRp09OwenOK8	10.0.0.130	49707	10.0.0.131	445	\\\\10.0.0.131\\IPC$	-	-	PIPE
+1697010400.034804	CpF4Eu3MMSV9tjLOx1	10.0.0.130	49711	10.0.0.131	445	\\\\10.0.0.131\\ADMIN$	-	-	DISK
+1697010400.293274	CpF4Eu3MMSV9tjLOx1	10.0.0.130	49711	10.0.0.131	445	\\\\10.0.0.131\\IPC$	-	-	PIPE
+#close	2026-12-01-16-44-06
