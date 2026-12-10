@@ -75,7 +75,7 @@ To ensure continued access to the system across reboots, the attacker configured
 
 - Can you determine the URL of the second file downloaded by the attacker?
 
-![del](2_.png)
+![del](images/2_.png)
 
 After configuring everything the threat actor downloaded another payload the one script scheduled for active monitoring from the URL **`http://87.96.21.84/del.ps1`**.
 
