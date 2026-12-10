@@ -1,0 +1,26 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	files
+#open	2026-12-03-10-25-13
+#fields	ts	fuid	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	source	depth	analyzers	mime_type	filename	duration	local_orig	is_orig	seen_bytes	total_bytes	missing_bytes	overflow_bytes	timedout	parent_fuid	md5	sha1	sha256	extracted	extracted_cutoff	extracted_size
+#types	time	string	string	addr	port	addr	port	string	count	set[string]	string	string	interval	bool	bool	count	count	count	count	bool	string	string	string	string	string	bool	count
+1714264330.366880	FctZzs2HXhorRjJBR6	CqcSk5KQHzzTqFBRg	87.96.21.81	62594	87.96.21.84	80	HTTP	0	(empty)	text/plain	-	0.000176	F	F	5024	5024	0	0	F	-	-	-	-	-	-	-
+1714264332.408444	F4hlEY1YI6TbuhcDj6	CybiRi157NAjVzqPj5	87.96.21.81	64279	87.96.21.84	80	HTTP	0	(empty)	text/html	-	0.000000	F	F	844	844	0	0	F	-	-	-	-	-	-	-
+1714264332.631706	FIDtNCZM1kzNYIV8g	CkFNGe4tWKgSSNWboe	87.96.21.81	64280	87.96.21.84	80	HTTP	0	(empty)	text/plain	-	0.000000	F	F	343	343	0	0	F	-	-	-	-	-	-	-
+1714264332.715564	FGpO0e2rJzCnJTUGn5	CTw8oR3DQqnTPKdhzj	87.96.21.81	64281	87.96.21.84	80	HTTP	0	(empty)	text/plain	-	0.000000	F	F	343	343	0	0	F	-	-	-	-	-	-	-
+1714264332.864426	FDFMqa3dMlzkuCI32c	CMzrTC1jdjjmk8ItHj	87.96.21.81	64282	87.96.21.84	80	HTTP	0	(empty)	text/plain	-	0.000000	F	F	2559	2559	0	0	F	-	-	-	-	-	-	-
+1714264332.896052	F56nEo1T0AOipvGQCb	CoipDtrB9weTN9jed	87.96.21.81	64283	87.96.21.84	80	HTTP	0	(empty)	text/plain	-	0.000327	F	F	22165	22165	0	0	F	-	-	-	-	-	-	-
+1714264332.921873	FGSmEM1FOmthI5zhbe	CAzziX20jQKGyaJJtf	87.96.21.81	64284	87.96.21.84	80	HTTP	0	(empty)	text/plain	-	0.001389	F	F	149645	149645	0	0	F	-	-	-	-	-	-	-
+1714264332.961539	Fqlwm33NIO6O2cKvfe	CLiLC6h1R8EElWXud	87.96.21.81	64285	87.96.21.84	80	HTTP	0	(empty)	text/plain	-	0.000000	F	F	72	72	0	0	F	-	-	-	-	-	-	-
+1714264333.162527	FyYqrHZvXrcI4Ih04	CKwDFv32k57tsmqWlf	87.96.21.81	64286	87.96.21.84	80	HTTP	0	(empty)	text/plain	-	0.000355	F	F	22165	22165	0	0	F	-	-	-	-	-	-	-
+1714264334.873948	FqB6lDg4gQN1mcG1	CXYTbR1znWUA1j396h	87.96.21.81	64287	87.96.21.84	80	HTTP	0	PE	application/x-dosexec	-	0.000717	F	F	72704	72704	0	0	F	-	-	-	-	-	-	-
+1714264340.936770	Fy3UvU32QJ3DL7phQc	CSznh51M20UJRg6Xu9	87.96.21.81	64288	87.96.21.84	80	HTTP	0	(empty)	text/plain	-	0.000000	F	F	343	343	0	0	F	-	-	-	-	-	-	-
+1714264341.129474	FoShGm2TyU4o1cN4ad	CsZle54iG2wENdeWfb	87.96.21.81	64289	87.96.21.84	80	HTTP	0	(empty)	text/plain	-	0.000000	F	F	2559	2559	0	0	F	-	-	-	-	-	-	-
+1714264341.132393	FjX1QHlIOrc2B3Wf8	CEgKO13Jqqr9GZaoY	87.96.21.81	64290	87.96.21.84	80	HTTP	0	(empty)	text/plain	-	0.000388	F	F	22165	22165	0	0	F	-	-	-	-	-	-	-
+1714264341.140068	F5WJRp4UBDyxQFPPo5	CAtlgF1BzmsPMt6in5	87.96.21.81	64291	87.96.21.84	80	HTTP	0	(empty)	text/plain	-	0.001305	F	F	149645	149645	0	0	F	-	-	-	-	-	-	-
+1714264341.145013	Fv6XYND1M0j3Z8iv9	Cld2ed4FYj38sObseb	87.96.21.81	64292	87.96.21.84	80	HTTP	0	(empty)	text/plain	-	0.000000	F	F	72	72	0	0	F	-	-	-	-	-	-	-
+1714264341.151162	FycNQp3rc3hH0CVYEd	CVflnC3u7wk3Ydkls8	87.96.21.81	64293	87.96.21.84	80	HTTP	0	(empty)	text/plain	-	0.000334	F	F	22165	22165	0	0	F	-	-	-	-	-	-	-
+1714264341.276971	FuWWRh4bHGunKcglTj	CwS7WdATkKheiM4Wh	87.96.21.81	64294	87.96.21.84	80	HTTP	0	PE	application/x-dosexec	-	0.000783	F	F	72704	72704	0	0	F	-	-	-	-	-	-	-
+#close	2026-12-03-10-25-13

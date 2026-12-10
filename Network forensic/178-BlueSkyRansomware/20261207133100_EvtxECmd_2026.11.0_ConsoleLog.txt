@@ -1,0 +1,128 @@
+[19:01:00.161 INF] EvtxECmd version 2026.11.0
+
+Author: Eric Zimmerman (saericzimmerman@gmail.com)
+https://github.com/EricZimmerman/evtx
+[19:01:00.185 INF] Command line: -f /home/himanshu/Desktop/network_forensics/178-BlueSkyRansomware/BlueSkyRansomware.evtx --csv /home/himanshu/Desktop/network_forensics/178-BlueSkyRansomware/
+[19:01:00.186 INF] Console log: /home/himanshu/Desktop/network_forensics/178-BlueSkyRansomware/20261207133100_EvtxECmd_2026.11.0_ConsoleLog.txt
+[19:01:00.189 INF] CSV output will be saved to /home/himanshu/Desktop/network_forensics/178-BlueSkyRansomware/20261207133100_EvtxECmd_Output.csv
+[19:01:00.199 WRN] Maps directory /home/himanshu/evtx/EvtxECmd/bin/Release/net10.0/Maps does not exist! Event ID maps will not be loaded!!
+[19:01:00.203 INF] Processing /home/himanshu/Desktop/network_forensics/178-BlueSkyRansomware/BlueSkyRansomware.evtx...
+[19:01:00.216 INF] Chunk count: 8, Iterating records...
+[19:01:00.319 WRN] Record #: 214 (timestamp: 2024-04-21 23:28:48.9954253): Warning! Time just went backwards! Last seen time before change: 2024-04-21 23:28:53.0767399
+[19:01:00.336 INF] Event log details
+[19:01:00.336 INF] Flags: None
+Chunk count: 8
+Stored/Calculated CRC: 7F8D5DFA/7F8D5DFA
+Earliest timestamp: 2024-04-21 00:32:42.8033822
+Latest timestamp:   2024-04-23 10:11:10.4255165
+Total event log records found: 469
+
+[19:01:00.339 INF] Records included: 469 Errors: 0 Events dropped: 0
+[19:01:00.339 INF] Metrics (including dropped events)
+[19:01:00.340 INF] Event ID	Count
+[19:01:00.344 INF] 0		3
+[19:01:00.344 INF] 1		5
+[19:01:00.344 INF] 2		1
+[19:01:00.345 INF] 15		12
+[19:01:00.345 INF] 102		2
+[19:01:00.345 INF] 105		4
+[19:01:00.345 INF] 108		1
+[19:01:00.345 INF] 258		2
+[19:01:00.345 INF] 260		1
+[19:01:00.345 INF] 271		2
+[19:01:00.345 INF] 272		1
+[19:01:00.345 INF] 300		1
+[19:01:00.346 INF] 301		1
+[19:01:00.346 INF] 302		1
+[19:01:00.346 INF] 326		2
+[19:01:00.346 INF] 400		16
+[19:01:00.346 INF] 403		9
+[19:01:00.346 INF] 600		107
+[19:01:00.347 INF] 781		2
+[19:01:00.347 INF] 800		1
+[19:01:00.347 INF] 852		2
+[19:01:00.347 INF] 873		2
+[19:01:00.347 INF] 894		2
+[19:01:00.347 INF] 900		3
+[19:01:00.347 INF] 902		2
+[19:01:00.347 INF] 903		2
+[19:01:00.347 INF] 958		2
+[19:01:00.348 INF] 1001		11
+[19:01:00.348 INF] 1003		4
+[19:01:00.348 INF] 1033		1
+[19:01:00.348 INF] 1034		10
+[19:01:00.348 INF] 1066		2
+[19:01:00.348 INF] 1531		2
+[19:01:00.348 INF] 1532		1
+[19:01:00.348 INF] 3406		4
+[19:01:00.349 INF] 3407		4
+[19:01:00.349 INF] 3408		2
+[19:01:00.349 INF] 3454		1
+[19:01:00.349 INF] 4202		2
+[19:01:00.349 INF] 4625		1
+[19:01:00.349 INF] 5611		1
+[19:01:00.350 INF] 5615		2
+[19:01:00.350 INF] 5617		2
+[19:01:00.350 INF] 6000		4
+[19:01:00.350 INF] 6003		2
+[19:01:00.350 INF] 6253		2
+[19:01:00.350 INF] 8128		3
+[19:01:00.350 INF] 8224		3
+[19:01:00.350 INF] 9048		2
+[19:01:00.350 INF] 9666		4
+[19:01:00.351 INF] 9688		2
+[19:01:00.351 INF] 10000		2
+[19:01:00.351 INF] 10001		2
+[19:01:00.351 INF] 10005		1
+[19:01:00.351 INF] 10010		1
+[19:01:00.351 INF] 10981		2
+[19:01:00.351 INF] 15268		2
+[19:01:00.352 INF] 15457		2
+[19:01:00.352 INF] 16384		10
+[19:01:00.352 INF] 16394		10
+[19:01:00.352 INF] 17069		2
+[19:01:00.352 INF] 17101		2
+[19:01:00.352 INF] 17103		2
+[19:01:00.352 INF] 17104		2
+[19:01:00.352 INF] 17110		2
+[19:01:00.352 INF] 17111		2
+[19:01:00.352 INF] 17115		2
+[19:01:00.353 INF] 17117		2
+[19:01:00.353 INF] 17118		2
+[19:01:00.353 INF] 17125		2
+[19:01:00.353 INF] 17126		2
+[19:01:00.353 INF] 17136		2
+[19:01:00.353 INF] 17137		14
+[19:01:00.353 INF] 17147		1
+[19:01:00.353 INF] 17152		2
+[19:01:00.354 INF] 17162		2
+[19:01:00.354 INF] 17164		2
+[19:01:00.354 INF] 17176		2
+[19:01:00.354 INF] 17177		1
+[19:01:00.354 INF] 17201		2
+[19:01:00.354 INF] 17264		2
+[19:01:00.354 INF] 17663		2
+[19:01:00.354 INF] 17811		2
+[19:01:00.354 INF] 18453		15
+[19:01:00.354 INF] 18454		4
+[19:01:00.355 INF] 18456		44
+[19:01:00.355 INF] 18496		2
+[19:01:00.355 INF] 19030		2
+[19:01:00.355 INF] 25753		8
+[19:01:00.355 INF] 25754		4
+[19:01:00.355 INF] 26018		2
+[19:01:00.355 INF] 26022		8
+[19:01:00.356 INF] 26048		4
+[19:01:00.356 INF] 26067		4
+[19:01:00.356 INF] 26076		2
+[19:01:00.356 INF] 33090		3
+[19:01:00.356 INF] 33217		2
+[19:01:00.356 INF] 33218		2
+[19:01:00.357 INF] 41110		2
+[19:01:00.357 INF] 41111		2
+[19:01:00.357 INF] 49903		2
+[19:01:00.357 INF] 49904		2
+[19:01:00.357 INF] 49910		2
+[19:01:00.358 INF] 49916		2
+[19:01:00.358 INF] 49917		2
+[19:01:00.361 INF] Processed 1 file in 0.1712 seconds
