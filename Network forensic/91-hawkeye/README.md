@@ -79,7 +79,7 @@ Upon following the conversation between the attacker and the threat actor in the
 
 - What are the bankofamerica access credentials? (username:password)
 
-![data](images/log.png)
+![data](images/logs.png)
 
 From line-based text data mentioned above contains keylogs from Mail, Chrome, and Internet Explorer. The victim visited the bank website using Chrome, URL: `https://www.bankofamerica.com/`. The logs contain the victim's login credentials, username:password: **roman.mcguire:P@ssw0rd$**
 
