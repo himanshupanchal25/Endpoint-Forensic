@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ssl
+#open	2026-12-11-14-20-47
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	version	cipher	curve	server_name	resumed	last_alert	next_protocol	established	ssl_history	cert_chain_fps	client_cert_chain_fps	sni_matches_cert
+#types	time	string	addr	port	addr	port	string	string	string	string	bool	string	string	bool	string	vector[string]	vector[string]	bool
+1554929278.702845	CGOZ5V1QBn4y2VViX6	10.4.10.132	49209	216.58.193.131	443	TLSv10	TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA	secp256r1	update.googleapis.com	F	-	-	T	CsxknGIi	83df99b8df6c3810fb9d5df4b66979d0177c0be3e43fe02cdda1af512d67a3fb,be0ccd54d4cecda1bd5e5d9ecc85a04c2c1f93a5220d77fde88fe9ad081f641b	(empty)	T
+#close	2026-12-11-14-20-47

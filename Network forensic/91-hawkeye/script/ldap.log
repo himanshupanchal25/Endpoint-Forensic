@@ -1,0 +1,17 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ldap
+#open	2026-12-11-14-20-47
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	message_id	version	opcode	result	diagnostic_message	object	argument
+#types	time	string	addr	port	addr	port	int	int	string	string	string	string	string
+1554928653.383445	CxVhPZ1XJkquVvqs37	10.4.10.132	49200	10.4.10.4	389	15	3	bind SASL	success	-	-	GSS-SPNEGO
+1554928653.389949	CvEhS83bZ9o3sbzkR5	10.4.10.132	49202	10.4.10.4	389	19	3	bind SASL	success	-	-	GSS-SPNEGO
+1554928653.398842	CvEhS83bZ9o3sbzkR5	10.4.10.132	49202	10.4.10.4	389	23	-	unbind	-	-	-	-
+1554928653.917245	CxVhPZ1XJkquVvqs37	10.4.10.132	49200	10.4.10.4	389	24	-	unbind	-	-	-	-
+1554931297.751570	Cufxa53WvA0ZxjHYq3	10.4.10.132	49220	10.4.10.4	389	7	3	bind SASL	success	-	-	GSS-SPNEGO
+1554931297.752753	Cufxa53WvA0ZxjHYq3	10.4.10.132	49220	10.4.10.4	389	8	-	unbind	-	-	-	-
+1554931486.870063	CRHWsU1aGGnJGGC9Q5	10.4.10.132	49222	10.4.10.4	389	11	3	bind SASL	success	-	-	GSS-SPNEGO
+1554931486.871303	CRHWsU1aGGnJGGC9Q5	10.4.10.132	49222	10.4.10.4	389	12	-	unbind	-	-	-	-
+#close	2026-12-11-14-20-47

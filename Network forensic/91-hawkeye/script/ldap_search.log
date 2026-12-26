@@ -1,0 +1,17 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ldap_search
+#open	2026-12-11-14-20-47
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	message_id	scope	deref_aliases	base_object	result_count	result	diagnostic_message	filter	attributes
+#types	time	string	addr	port	addr	port	int	string	string	string	count	string	string	string	vector[string]
+1554928653.386336	CxVhPZ1XJkquVvqs37	10.4.10.132	49200	10.4.10.4	389	16	tree	never	DC=pizzajukebox,DC=com	1	success	-	(|(distinguishedName=DC=pizzajukebox,DC=com))	-
+1554928653.390995	CvEhS83bZ9o3sbzkR5	10.4.10.132	49202	10.4.10.4	389	20	base	never	-	1	success	-	(objectClass=*)	-
+1554928653.391323	CvEhS83bZ9o3sbzkR5	10.4.10.132	49202	10.4.10.4	389	21	base	never	CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=pizzajukebox,DC=com	1	success	-	(objectClass=*)	-
+1554928653.391664	CxVhPZ1XJkquVvqs37	10.4.10.132	49200	10.4.10.4	389	22	tree	never	cn=policies,cn=system,DC=pizzajukebox,DC=com	1	success	-	(|(distinguishedName=CN={31B2F340-016D-11D2-945F-00C04FB984F9},CN=Policies,CN=System,DC=pizzajukebox,DC=com))	-
+1554931294.173217	Cal2KY2ZTIid6z7124	10.4.10.132	49628	10.4.10.4	389	15	base	never	-	1	success	-	(&(&(&(&(DnsDomain=pizzajukebox.com.)(Host=BEIJING-5CD1-PC))(DomainSid=S-1-5-21-3184689889-1368878383-247180175))(DomainGuid=bc2e0067-0b5c-4608-8113-2a990ddf69ca))(NtVer=0x20000016))	-
+1554931297.630302	C2co1i1f0c568LBol8	10.4.10.132	62854	10.4.10.4	389	16	base	never	-	1	success	-	(&(&(&(DnsDomain=pizzajukebox.com.)(Host=BEIJING-5CD1-PC))(DomainGuid=bc2e0067-0b5c-4608-8113-2a990ddf69ca))(NtVer=0x20000016))	-
+1554931297.750284	Cufxa53WvA0ZxjHYq3	10.4.10.132	49220	10.4.10.4	389	5	base	never	-	1	success	-	(objectclass=*)	-
+1554931351.452822	CSE2I64OtgKTiJIBS2	10.4.10.132	62858	10.4.10.4	389	17	base	never	-	1	success	-	(&(&(&(DnsDomain=pizzajukebox.com.)(Host=BEIJING-5CD1-PC))(DomainGuid=bc2e0067-0b5c-4608-8113-2a990ddf69ca))(NtVer=0x00000016))	-
+#close	2026-12-11-14-20-47

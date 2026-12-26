@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	pe
+#open	2026-12-11-14-20-47
+#fields	ts	id	machine	compile_ts	os	subsystem	is_exe	is_64bit	uses_aslr	uses_dep	uses_code_integrity	uses_seh	has_import_table	has_export_table	has_cert_table	has_debug_data	section_names
+#types	time	string	string	time	string	string	bool	bool	bool	bool	bool	bool	bool	bool	bool	bool	vector[string]
+1554928674.864604	F8Fzcua6pCqZ7Jpb8	I386	1554871420.000000	Windows XP	WINDOWS_GUI	T	F	T	F	F	T	T	F	F	T	.text,.rdata,.data,.rsrc,.reloc
+#close	2026-12-11-14-20-47

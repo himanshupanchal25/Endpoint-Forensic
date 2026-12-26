@@ -1,0 +1,25 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	files
+#open	2026-12-11-14-20-47
+#fields	ts	fuid	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	source	depth	analyzers	mime_type	filename	duration	local_orig	is_orig	seen_bytes	total_bytes	missing_bytes	overflow_bytes	timedout	parent_fuid	md5	sha1	sha256	extracted	extracted_cutoff	extracted_size
+#types	time	string	string	addr	port	addr	port	string	count	set[string]	string	string	interval	bool	bool	count	count	count	count	bool	string	string	string	string	string	bool	count
+1554928653.398211	FS6Whp3GkEVOVEe3Ub	Cwcket202OyPOlYRbe	10.4.10.132	49203	10.4.10.4	445	SMB	0	(empty)	text/ini	pizzajukebox.com\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\gpt.ini	0.000000	T	F	22	22	0	0	F	-	-	-	-	-	-	-
+1554928674.864604	F8Fzcua6pCqZ7Jpb8	C0UPVQ2oarmZR8OoYh	10.4.10.132	49204	217.182.138.150	80	HTTP	0	PE	application/x-dosexec	-	1.212600	F	F	2025472	2025472	0	0	F	-	-	-	-	-	-	-
+1554928695.821153	FsRUCH3B4XGFEha6Me	CPW6UkRj6HC7AgrM2	10.4.10.132	49205	66.171.248.178	80	HTTP	0	(empty)	text/plain	-	0.000000	F	F	14	14	0	0	F	-	-	-	-	-	-	-
+1554928696.712359	F8HG7C1qaNEgBpqfcb	CWOWYeuxS2Xdq2cve	10.4.10.132	49206	23.229.162.69	587	SMTP	1	(empty)	text/plain	-	0.000239	T	T	1597	-	0	0	F	-	-	-	-	-	-	-
+1554929300.201885	FxrFwufBLn7eQH9I6	CE0Wkw4W6TUdRSMFdd	10.4.10.132	49210	66.171.248.178	80	HTTP	0	(empty)	text/plain	-	0.000000	F	F	14	14	0	0	F	-	-	-	-	-	-	-
+1554929301.047696	FAN54M2QOqrXATEU66	COZXsA1cNhwxye6UYd	10.4.10.132	49211	23.229.162.69	587	SMTP	1	(empty)	text/plain	-	0.000426	T	T	1597	-	0	0	F	-	-	-	-	-	-	-
+1554929904.522476	FzAnEt2b85Zw5MHz76	CUxO591Ex33UrMaSGa	10.4.10.132	49213	66.171.248.178	80	HTTP	0	(empty)	text/plain	-	0.000000	F	F	14	14	0	0	F	-	-	-	-	-	-	-
+1554929905.163955	FRNz1e3cuV7NlDKiqg	CeM8Mf2o35M2zbfek4	10.4.10.132	49214	23.229.162.69	587	SMTP	1	(empty)	text/plain	-	0.000376	T	T	1597	-	0	0	F	-	-	-	-	-	-	-
+1554930510.284397	FDgKsv13SQL6K75Amd	CgE7jb3JymWYpCDQ89	10.4.10.132	49216	66.171.248.178	80	HTTP	0	(empty)	text/plain	-	0.000000	F	F	14	14	0	0	F	-	-	-	-	-	-	-
+1554930510.906290	FMyaLY2eWU5T1Ox0g8	COnaJO1y9HpSF4dS3j	10.4.10.132	49217	23.229.162.69	587	SMTP	1	(empty)	text/plain	-	0.000251	T	T	1597	-	0	0	F	-	-	-	-	-	-	-
+1554931114.410908	FZ2HSt119iW1aXdav5	CNMHc92jiPBtXlPUdg	10.4.10.132	49218	66.171.248.178	80	HTTP	0	(empty)	text/plain	-	0.000000	F	F	14	14	0	0	F	-	-	-	-	-	-	-
+1554931115.050891	FQliN7kyrkjfP6flf	CJVvlm4jguIqfBcUk9	10.4.10.132	49219	23.229.162.69	587	SMTP	1	(empty)	text/plain	-	0.000290	T	T	1597	-	0	0	F	-	-	-	-	-	-	-
+1554931718.567338	F7OVmn1yCbI21GeOU2	CYkFqf22oYdw1aNWGd	10.4.10.132	49224	66.171.248.178	80	HTTP	0	(empty)	text/plain	-	0.000000	F	F	14	14	0	0	F	-	-	-	-	-	-	-
+1554931719.222146	FhO2uG1B6tJffFzGCk	CjJkgw2QCYpb69xQq9	10.4.10.132	49225	23.229.162.69	587	SMTP	1	(empty)	text/plain	-	0.000236	T	T	1597	-	0	0	F	-	-	-	-	-	-	-
+1554932322.705579	F1WCzz4h35i06GTrwh	CsaHPE3D9l2Ny3Zc3d	10.4.10.132	49226	66.171.248.178	80	HTTP	0	(empty)	text/plain	-	0.000000	F	F	14	14	0	0	F	-	-	-	-	-	-	-
+1554932323.343924	FV97103CXdGjRqm1Ti	ChD2YQ2mAPfLX4uBn	10.4.10.132	49227	23.229.162.69	587	SMTP	1	(empty)	text/plain	-	0.000335	T	T	1597	-	0	0	F	-	-	-	-	-	-	-
+#close	2026-12-11-14-20-47

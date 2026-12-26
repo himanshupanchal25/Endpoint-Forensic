@@ -1,0 +1,17 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	smb_mapping
+#open	2026-12-11-14-20-47
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	path	service	native_file_system	share_type
+#types	time	string	addr	port	addr	port	string	string	string	string
+1554928652.894374	CxdKGp2pQz0SGzLcGh	10.4.10.132	49197	10.4.10.4	445	\\\\PizzaJukebox-DC\\IPC$	-	-	PIPE
+1554928653.009195	CxdKGp2pQz0SGzLcGh	10.4.10.132	49197	10.4.10.4	445	\\\\PizzaJukebox-DC\\Shared	-	-	DISK
+1554928653.397116	Cwcket202OyPOlYRbe	10.4.10.132	49203	10.4.10.4	445	\\\\PizzaJukebox-DC.pizzajukebox.com\\sysvol	-	-	DISK
+1554929518.260937	CmY5B41PW5TVVVs5U2	10.4.10.132	49212	10.4.10.4	445	\\\\PizzaJukebox-DC.pizzajukebox.com\\IPC$	-	-	PIPE
+1554930419.964920	C75MKA4orjP3lH6Xc	10.4.10.132	49215	10.4.10.4	445	\\\\PizzaJukebox-DC.pizzajukebox.com\\IPC$	-	-	PIPE
+1554931351.574469	ChSxRD4fJPDkPPUUJc	10.4.10.132	49221	10.4.10.4	445	\\\\PizzaJukebox-DC.pizzajukebox.com\\IPC$	-	-	PIPE
+1554931546.741769	C2NbJl4QSynCd1dmN	10.4.10.132	49223	10.4.10.4	445	\\\\PizzaJukebox-DC.pizzajukebox.com\\IPC$	-	-	PIPE
+1554932448.481853	CA7eGC4qGOx4lTsGZj	10.4.10.132	49228	10.4.10.4	445	\\\\PizzaJukebox-DC.pizzajukebox.com\\IPC$	-	-	PIPE
+#close	2026-12-11-14-20-47
