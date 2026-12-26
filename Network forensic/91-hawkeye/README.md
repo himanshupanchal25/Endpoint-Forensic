@@ -58,10 +58,10 @@ Now that we know the motive and goal of the threat actor, the final step of the 
 The threat actor abused the victim's email account to send the stolen data to the same mailbox **sales.del@macwinlogistics.in** using the SMTP protocol. The data was encoded in Base64 before being transmitted via email.
 This is classica Exfiltration Scenarios where An employee or compromised account sends sensitive files to itself (e.g., `alice@corp.com → alice@corp.com)` to bypass outbound-domain alerts, keep a draft/archive, or trigger a mailbox auto-forward rule to an external address. There are few more scenarios:
 
-- BCC / distribution expansion: The visible To matches From, while the real exfiltration target is in BCC, a hidden alias, or a downstream transport rule.
-- Header vs. envelope mismatch: SMTP separates routing (MAIL FROM / RCPT TO) from displayed headers (From: / To:). A message can display identical From and To headers while actually routing to an external recipient—or vice versa.
-- Spoofed self-mail: Attackers sometimes forge internal-looking self-addressed mail to evade basic reputation checks if SPF, DKIM, and DMARC aren't strictly enforced.
-
+`BCC / distribution expansion: The visible To matches From, while the real exfiltration target is in BCC, a hidden alias, or a downstream transport rule.
+Header vs. envelope mismatch: SMTP separates routing (MAIL FROM / RCPT TO) from displayed headers (From: / To:). A message can display identical From and To headers while actually routing to an external recipient—or vice versa.
+Spoofed self-mail: Attackers sometimes forge internal-looking self-addressed mail to evade basic reputation checks if SPF, DKIM, and DMARC aren't strictly enforced.
+`
 - What is the password used by the malware to send the email?
 
 ![password](images/pass.png)
