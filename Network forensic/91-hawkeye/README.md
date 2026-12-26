@@ -58,6 +58,7 @@ Now that we know the motive and goal of the threat actor, the final step of the 
 The threat actor abused the victim's email account to send the stolen data to the same mailbox **sales.del@macwinlogistics.in** using the SMTP protocol. The data was encoded in Base64 before being transmitted via email.
 This is classica Exfiltration Scenarios where An employee or compromised account sends sensitive files to itself (e.g., `alice@corp.com → alice@corp.com)` to bypass outbound-domain alerts, keep a draft/archive, or trigger a mailbox auto-forward rule to an external address.
 - What is the password used by the malware to send the email?
+
 ![password](images/pass.png)
 
 We can clearly see the email ID and password used by the malware in the PCAP, encoded in Base64: `U2FsZXNAMjM=` **Sales@23**
