@@ -61,7 +61,7 @@ This is classica Exfiltration Scenarios where An employee or compromised account
 -- BCC / distribution expansion: The visible To matches From, while the real exfiltration target is in BCC, a hidden alias, or a downstream transport rule.
 -- Header vs. envelope mismatch: SMTP separates routing (MAIL FROM / RCPT TO) from displayed headers (From: / To:). A message can display identical From and To headers while actually routing to an external recipient—or vice versa.
 -- Spoofed self-mail: Attackers sometimes forge internal-looking self-addressed mail to evade basic reputation checks if SPF, DKIM, and DMARC aren't strictly enforced.
--- What is the password used by the malware to send the email?
+- What is the password used by the malware to send the email?
 
 ![password](images/pass.png)
 
