@@ -1,0 +1,18 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	weird
+#open	2026-12-15-10-52-14
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	name	addl	notice	peer	source
+#types	time	string	addr	port	addr	port	string	string	bool	string	string
+1702388307.926769	C2Ijdc4kcupRn22eNc	146.190.21.92	47284	134.209.197.3	61616	bad_TCP_checksum	-	F	zeek	TCP
+1702388308.057280	C2Ijdc4kcupRn22eNc	146.190.21.92	47284	134.209.197.3	61616	data_before_established	-	F	zeek	TCP
+1702388308.057281	C2Ijdc4kcupRn22eNc	146.190.21.92	47284	134.209.197.3	61616	inappropriate_FIN	-	F	zeek	TCP
+1702388308.057967	CvxKNr3qQQbAL1Jxa3	134.209.197.3	49750	146.190.21.92	8000	bad_TCP_checksum	-	F	zeek	TCP
+1702388308.061431	CvxKNr3qQQbAL1Jxa3	134.209.197.3	49750	146.190.21.92	8000	active_connection_reuse	-	F	zeek	TCP
+1702388308.072900	CgUO5S3uDz0i7H8vUd	134.209.197.3	49764	146.190.21.92	8000	active_connection_reuse	-	F	zeek	TCP
+1702388308.116409	CQDISA8CHeehn8Qwg	134.209.197.3	46158	128.199.52.72	80	active_connection_reuse	-	F	zeek	TCP
+1702388308.124772	CHALHD4yXjlw5ta5xj	134.209.197.3	43400	146.190.21.92	443	active_connection_reuse	-	F	zeek	TCP
+1702388308.744629	CgX1EZAFIN4xjar2e	134.209.197.3	43400	146.190.21.92	443	above_hole_data_without_any_acks	16384	F	zeek	TCP
+#close	2026-12-15-10-52-14
