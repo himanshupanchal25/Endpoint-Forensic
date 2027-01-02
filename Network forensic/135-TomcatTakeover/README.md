@@ -72,3 +72,121 @@ The attacker utilized the HTTP POST method to upload a shell to the URI "/manage
 ![cron](images/in.png)
 
 The attacker initiated a reverse shell via a `GET` request targeting the URI `/JXQOZY`. This payload successfully executed additional commands, including identifying the current user and writing a cron job to the `/tmp` directory.
+
+### Indicators of compromise (IOCs)
+
+- IP:[14.0.0.120]
+- File Hashes:[bc4900bad640e4937eb70575de02bea6541130e478d2c50d4cc4b2ca4dad4d22] 
+- File Names:[JXQOZY.war] [rzpmxxmm.jsp]
+- Credentials Compromised:[admin:tomcat]
+
+### MITRE ATT&CK Mapping:
+
+- **T1595** (Active Scanning) under the Reconnaissance tactic—where adversaries probe targets directly via network traffic to gather intelligence.
+
+- **T1595.003** (Active Scanning) Wordlist Scanning, under the Reconnaissance tactic, where attackers send automated requests using generic or custom wordlists to discover hidden web paths, endpoints, files, subdomains, or cloud storage buckets.
+
+- **T1110** (Brute Force) is an Enterprise Credential Access technique where attackers try to gain account access through repetitive guessing.
+
+- **T1505.003** (Server Software Component: Web Shell) is a persistence sub-technique where attackers drop a malicious web script onto an internet-facing web server to run commands, maintain access, or pivot deeper into a network.
+
+- **T1059** (Command and Scripting Interpreter) covers adversaries abusing built-in shells, scripting languages, or CLIs to run commands, scripts, or payloads under the Execution tactic.
+
+- **T1033** (System Owner/User Discovery) is a Discovery technique where adversaries check who owns a system, who is currently logged in, or which accounts are active to decide their next move.
+
+- **T1053.003** (Scheduled Task/Job: Cron) covers adversaries abusing the Unix-like cron utility (and crontab schedules) to run malicious code once, on a recurring schedule, or at startup for execution, persistence, or privilege escalation.
+
+### Cyber Kill Chain Mapping
+
+- **Reconnasissance**: Nmap scan to discover exposed tomcat service, dirbuster enumeration find the /manager page, brute-force admin credentials.
+
+- **Weaponization**: Packaging a web shell inside `*.war` archive.
+
+- **Delivery**: uploading `*.war` via `/manager/html/upload` 
+
+- **Exploitation**: Tomcat unpacls `*.war` into webapps and then attacker trigger `/JXQOZY` to execute code.
+
+- **Installation**: Creating a cron job to maintain persistence `/tmp`
+
+- **Command & Control (c2)**: Interactive reverse shell trigger via `/JXQOZY`
+
+- **Action on Objective**: Running `whoami` to confirm execution context and retainning persistent access.
+
+### Sigma rule
+```
+title: Apache Tomcat war (remote shell) file upload via manager interface.
+id: cfc1d369-2274-4a01-94c3-782ebf481637
+status: test
+description: Detect successful HTTP POST or PUT requests targeting Apache Tomcat Manager deployment endpoints (/manager/html/upload or /manager/text/deploy.) Attackers frequently abuse these endpoint to place or upload Remote Code Execution (RCE)
+refrences: https://hacktricks.wiki/en/network-services-pentesting/pentesting-web/tomcat/index.html
+author: himanshu
+date: 02-01-2027
+tags: 
+    - attack.initial_access
+    - attack.execution
+    - attack.t1505.003
+    - attack.t1190
+    - attack. persistence
+logsource:
+      category: web server
+detection:
+    selection-endpoint:
+        cs-uri-stem|contains:
+            - '/manager/html/upload'
+            - '/manager/text/deploy'
+    selection_method:
+        cs-method:
+            - 'POST'
+            - 'PUT'
+    selection_status:
+        sc-status:
+            - 200
+            - 302
+    filter_main_internal_deploy:
+        c-ip:
+            - '127.0.0.1'
+            - '::1'
+    condition: selection_endpoint and selection_method and selection_status and filter_main_internal_deploy
+falsepositives:
+    - legitimate war application deployment or upload made by authorized DevOps/admin teams via the Tomcat Manager web UI or API
+level: high
+```
+### Yara Rule
+
+```
+rule jsp_reverse_shell{
+	meta:
+	     description = "detect jsp reverse shell"
+	     author= "Himanshu"
+	     reference = "MITRE ATT&CK T1505.003 / T1059"
+	     severity = "high"
+	strings:
+	     $s_sock = "new Socket" ascii wide
+	     $s_exec = "Runtime.getRuntime().exec" ascii wide
+	     $s_conn = "StreamConnector" ascii wide
+	     $s_os = "os.name" ascii wide
+	     $s_sh1 = "/bin/sh" ascii wide
+	     $s_sh2 = "cmd.exe" ascii wide
+	condition:
+	     $s_sock and $s_ecec and $s_conn and $s_os and ($s_sh1 or $s_sh2)
+}
+```
+### Suricata Rule
+
+```
+alert http $EXTERNAL_NET any -> $HOME_NET any (msg:"Local Apache Tomcat war upload"); flow:established,to_server; http.method; content:"POST"; http.uri; content:"/manager/html/upload"; nocase; http.request_body; content:".war"; nocase; classtype: web-application-attack; sid:1000136; rev:1;)
+
+alert http $EXTERNAL_NET any -> $HOME_NET any (msg:"Local Apache Tomcat manager page brute force attempt"); flow:estabished, from_server; http.stat_code; content"404"; http.uri; content:"/manager"; nocase; threshold:type both, track by_dst, count 5, seconds 30; classtype: attempted-admin; sid:1000137; rev:1;)
+```
+
+### Remediation Prioritization & Hardening
+
+- Immediate(0-24 hours): Block `14.0.0.120`, undeploy or delete `JXQOZY.war` and its `webapps/` folder, remove the malicious cron job, and change default admin passwords `admin:tomcat`
+
+- Short-Term/ Hardening: Restrict `/manager` and `/host-manager` to internal/admin IPs.
+
+### Lesson Learned
+
+This incident succeeded due to chain of preventable configuration and visibility gaps rather than zero day exploit.
+Apache administrative interface (/manager) was exposed to external access and protected by weak credentials,defalut credentials.The lack of upload restrictions, outbound egress filtering allowed the reverse shell to spawn os shell.
+
