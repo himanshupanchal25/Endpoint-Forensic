@@ -80,37 +80,25 @@ The attacker initiated a reverse shell via a `GET` request targeting the URI `/J
 - File Names:[JXQOZY.war] [rzpmxxmm.jsp]
 - Credentials Compromised:[admin:tomcat]
 
-### MITRE ATT&CK Mapping:
+### MITRE ATT&CK Mapping
 
-- **T1595** (Active Scanning) under the Reconnaissance tactic—where adversaries probe targets directly via network traffic to gather intelligence.
+- T1595 (Active Scanning): The attacker performed an active scan to discover exposed Tomcat service.
+- T1595.003 (Active Scanning - Wordlist Scanning): The attacker used the dirbuster tool to enumerate hidden web paths and files.
+- T1110 (Brute Force): The attacker brute-forced the admin panel credentials.
+- T1505.003 (Server Software Component: Web Shell): The attacker dropped a malicious web script onto an internet-facing web server to run commands and maintain access.
+- T1059 (Command and Scripting Interpreter): The attacker used the whoami command to confirm execution context.
+- T1033 (System Owner/User Discovery): The attacker used the whoami command to confirm execution context.
+- T1053.003 (Scheduled Task/Job: Cron): The attacker created a cron job to maintain persistence.
 
-- **T1595.003** (Active Scanning) Wordlist Scanning, under the Reconnaissance tactic, where attackers send automated requests using generic or custom wordlists to discover hidden web paths, endpoints, files, subdomains, or cloud storage buckets.
+#### Cyber Kill Chain Mapping
 
-- **T1110** (Brute Force) is an Enterprise Credential Access technique where attackers try to gain account access through repetitive guessing.
-
-- **T1505.003** (Server Software Component: Web Shell) is a persistence sub-technique where attackers drop a malicious web script onto an internet-facing web server to run commands, maintain access, or pivot deeper into a network.
-
-- **T1059** (Command and Scripting Interpreter) covers adversaries abusing built-in shells, scripting languages, or CLIs to run commands, scripts, or payloads under the Execution tactic.
-
-- **T1033** (System Owner/User Discovery) is a Discovery technique where adversaries check who owns a system, who is currently logged in, or which accounts are active to decide their next move.
-
-- **T1053.003** (Scheduled Task/Job: Cron) covers adversaries abusing the Unix-like cron utility (and crontab schedules) to run malicious code once, on a recurring schedule, or at startup for execution, persistence, or privilege escalation.
-
-### Cyber Kill Chain Mapping
-
-- **Reconnasissance**: Nmap scan to discover exposed tomcat service, dirbuster enumeration find the /manager page, brute-force admin credentials.
-
-- **Weaponization**: Packaging a web shell inside `*.war` archive.
-
-- **Delivery**: uploading `*.war` via `/manager/html/upload` 
-
-- **Exploitation**: Tomcat unpacls `*.war` into webapps and then attacker trigger `/JXQOZY` to execute code.
-
-- **Installation**: Creating a cron job to maintain persistence `/tmp`
-
-- **Command & Control (c2)**: Interactive reverse shell trigger via `/JXQOZY`
-
-- **Action on Objective**: Running `whoami` to confirm execution context and retainning persistent access.
+- Reconnaissance: Nmap scan to discover exposed Tomcat service, dirbuster enumeration find the /manager page, brute-force admin credentials.
+- Weaponization: Packaging a web shell inside `.war archive`.
+- Delivery: uploading `.war` via `/manager/html/upload`
+- Exploitation: Tomcat unpacls `.war` into webapps and then attacker trigger `/JXQOZY` to execute code.
+- Installation: Creating a cron job to maintain persistence `/tmp`
+- Command & Control (c2): Interactive reverse shell trigger via `/JXQOZY`
+- Action on Objective: Running `whoami` to confirm execution context and retainning persistent access.
 
 ### Sigma rule
 ```
@@ -187,6 +175,5 @@ alert http $EXTERNAL_NET any -> $HOME_NET any (msg:"Local Apache Tomcat manager 
 
 ### Lesson Learned
 
-This incident succeeded due to chain of preventable configuration and visibility gaps rather than zero day exploit.
-Apache administrative interface (/manager) was exposed to external access and protected by weak credentials,defalut credentials.The lack of upload restrictions, outbound egress filtering allowed the reverse shell to spawn os shell.
+This incident succeeded due to chain of preventable configuration and visibility gaps rather than zero day exploit. Apache administrative interface (/manager) was exposed to external access and protected by weak credentials,defalut credentials. The lack of upload restrictions, outbound egress filtering allowed the reverse shell to spawn os shell.
 
